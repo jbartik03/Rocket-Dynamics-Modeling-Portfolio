@@ -36,3 +36,11 @@ https://github.com/JonathanBartik/6DOF_RocketSim
 <img width="1793" height="848" alt="3D Trajectory" src="https://github.com/user-attachments/assets/acaa13ca-4e86-497d-b1d5-14eae61b4204" />
 <img width="1701" height="871" alt="Mach Number" src="https://github.com/user-attachments/assets/644c1d3e-fd36-4ec6-b06e-d87c16261b7f" />
 <img width="1796" height="842" alt="3D Velocity" src="https://github.com/user-attachments/assets/3e245e1f-9da8-4b79-ad4e-e507979a3853" />
+
+## Author
+
+Jonathan A. Bartik
+
+These simulators are original work developed as part of undergraduate aerospace modeling and simulation research at the University of North Florida.
+
+Copyright © 2026 Jonathan A. Bartik. All rights reserved.
